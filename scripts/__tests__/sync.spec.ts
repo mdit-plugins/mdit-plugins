@@ -473,6 +473,7 @@ describe("isEntryPoint guard", () => {
     const savedArgv = process.argv;
 
     process.argv = [savedArgv[0], path.resolve(import.meta.dirname, "..", "sync.ts")];
+
     expect(isEntryPoint()).toBe(true);
 
     process.argv = savedArgv;
@@ -485,6 +486,7 @@ describe("isEntryPoint guard", () => {
       savedArgv[0],
       path.resolve(import.meta.dirname, "..", "..", "node_modules/.unrun/sync.ts.abc123.mjs"),
     ];
+
     expect(isEntryPoint()).toBe(true);
 
     process.argv = savedArgv;
@@ -494,6 +496,7 @@ describe("isEntryPoint guard", () => {
     const savedArgv = process.argv;
 
     process.argv = [savedArgv[0], path.resolve(import.meta.dirname, "..", "bootstrap.ts")];
+
     expect(isEntryPoint()).toBe(false);
 
     process.argv = savedArgv;
@@ -503,6 +506,7 @@ describe("isEntryPoint guard", () => {
     const savedArgv = process.argv;
 
     process.argv = [savedArgv[0]];
+
     expect(isEntryPoint()).toBe(false);
 
     process.argv = savedArgv;

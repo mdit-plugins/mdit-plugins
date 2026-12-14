@@ -66,6 +66,7 @@ describe(resolveCdnMathJaxVersion, () => {
     const fetchSpy = vi.spyOn(globalThis, "fetch").mockRejectedValue(new Error("network error"));
 
     await expect(resolveCdnMathJaxVersion()).resolves.toBeNull();
+
     fetchSpy.mockRestore();
   });
 
@@ -77,6 +78,7 @@ describe(resolveCdnMathJaxVersion, () => {
     } as Response);
 
     await expect(resolveCdnMathJaxVersion()).resolves.toBeNull();
+
     fetchSpy.mockRestore();
   });
 
@@ -88,6 +90,7 @@ describe(resolveCdnMathJaxVersion, () => {
     } as Response);
 
     await expect(resolveCdnMathJaxVersion()).resolves.toBeNull();
+
     fetchSpy.mockRestore();
   });
 });

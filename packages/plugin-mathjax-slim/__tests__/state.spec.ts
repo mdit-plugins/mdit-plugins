@@ -27,9 +27,11 @@ describe("mathjax state isolation", () => {
       const md = new MarkdownIt({ html: true }).use(mathjaxAsync, instance);
 
       md.render("$x$");
+
       expect(resetSpy).toHaveBeenCalledTimes(1);
 
       md.renderInline("$y$");
+
       expect(resetSpy).toHaveBeenCalledTimes(2);
     });
 

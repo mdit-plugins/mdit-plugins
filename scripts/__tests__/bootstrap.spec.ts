@@ -23,9 +23,9 @@ const createTempRepo = (): string => {
 /**
  * Create a package directory fixture
  *
- * @param tempDir Temporary repository directory
- * @param name Directory name under packages/
- * @param options Fixture options
+ * @param tempDir - Temporary repository directory
+ * @param name - Directory name under packages/
+ * @param options - Fixture options
  */
 const createPackageDir = (
   tempDir: string,
@@ -45,7 +45,7 @@ const createPackageDir = (
 /**
  * Run the bootstrap script with the temporary directory as cwd
  *
- * @param tempDir Temporary repository directory
+ * @param tempDir - Temporary repository directory
  */
 const runBootstrap = (tempDir: string): void => {
   execFileSync(process.execPath, [bootstrapScript], {
@@ -58,8 +58,8 @@ const runBootstrap = (tempDir: string): void => {
 /**
  * Read a generated package.json
  *
- * @param tempDir Temporary repository directory
- * @param name Package directory name
+ * @param tempDir - Temporary repository directory
+ * @param name - Package directory name
  * @returns Parsed package.json
  */
 const readPackageJSON = (tempDir: string, name: string): Record<string, unknown> =>

@@ -12,7 +12,7 @@ const packagesDir = path.resolve(process.cwd(), "packages");
  * Only directories containing `src/index.ts` and no `package.json` are bootstrapped, so leftover or
  * unrelated directories never generate a duplicate package.
  *
- * @param pkgName Directory name under `packages/`
+ * @param pkgName - Directory name under `packages/`
  * @returns Whether the package needs bootstrapping
  */
 const shouldBootstrap = (pkgName: string): boolean => {

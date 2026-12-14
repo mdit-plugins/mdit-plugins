@@ -188,6 +188,7 @@ describe(advancedLinks, () => {
 
       // `Ruler.before` does not deduplicate, so the parser rules must not be registered again
       md.use(advancedLinks, { name: "video", renderer: (): string => "RESTORED" });
+
       expect(countRules()).toStrictEqual([1, 1]);
     });
 

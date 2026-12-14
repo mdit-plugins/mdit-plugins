@@ -840,6 +840,7 @@ bar
       });
 
       markdownItValidate.parse(":\n::\n:::\n::::\n:::::\n", {});
+
       expect(spy).toHaveBeenCalledTimes(6);
     });
 

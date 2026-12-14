@@ -89,6 +89,7 @@ describe("plugin compatibility", () => {
 
     it("should work with figure disabled focusable", () => {
       const md = new MarkdownIt({ html: true }).use(attrs).use(figure, { focusable: false });
+
       expect(md.render(`![image](/logo.svg "caption"){.center}`)).toBe(
         '<figure><img src="/logo.svg" alt="image" class="center"><figcaption>caption</figcaption></figure>\n',
       );

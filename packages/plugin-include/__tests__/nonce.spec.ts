@@ -29,12 +29,14 @@ describe("include nonce markers", () => {
 
     // a leaked marker from an earlier render must not be replayable in the same env
     md.render("text", env);
+
     expect(env[includeNonceKey]).toMatch(/^[0-9a-f]{16}$/);
     expect(env[includeNonceKey]).not.toBe(firstNonce);
 
     const otherEnv: IncludeEnv = { filePath: __filename };
 
     md.render("text", otherEnv);
+
     expect(otherEnv[includeNonceKey]).toMatch(/^[0-9a-f]{16}$/);
   });
 

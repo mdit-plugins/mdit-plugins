@@ -15,6 +15,7 @@ describe("preloadDynamicFonts", () => {
     expect(loadDynamicFiles).not.toHaveBeenCalled();
 
     await instance.outputStyle();
+
     expect(loadDynamicFiles).not.toHaveBeenCalled();
 
     loadDynamicFiles.mockRestore();

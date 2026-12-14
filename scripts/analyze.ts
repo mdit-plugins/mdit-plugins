@@ -8,7 +8,7 @@ const DIST_DIR = "dist";
 /**
  * Get package directory names that have build output
  *
- * @param packagesDir Packages directory
+ * @param packagesDir - Packages directory
  * @returns Package directory names with a dist directory
  */
 export const getPackagesWithDist = (packagesDir: string): string[] =>
@@ -33,7 +33,7 @@ const analyzerOptions = {
 /**
  * Generate and upload bundle analysis reports
  *
- * @param packagesDir Packages directory
+ * @param packagesDir - Packages directory
  */
 const analyze = async (packagesDir: string): Promise<void> => {
   const packages = getPackagesWithDist(packagesDir);

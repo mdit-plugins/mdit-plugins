@@ -87,6 +87,7 @@ describe("tab browser", () => {
 
       wrapper.className = "tabs-tabs-wrapper";
       document.body.append(wrapper);
+
       expect(() => register()).not.toThrow();
     });
 

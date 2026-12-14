@@ -183,7 +183,7 @@ const spec: ComparisonSpec = defineComparison({
     {
       name: "nested-definitions",
       sizes: [128, 256, 512, 1024],
-      build: (size) => {
+      build: (size): string => {
         let markdown = "Term\n: Definition\n";
 
         for (let level = 0; level < size; level++)
