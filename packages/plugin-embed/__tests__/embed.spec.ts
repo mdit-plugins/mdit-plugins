@@ -57,6 +57,7 @@ describe(embed, () => {
         expected.forEach((expectedContent) => {
           expect(result).toContain(expectedContent);
         });
+
         expect(result).toMatchSnapshot();
       });
     });
@@ -94,6 +95,7 @@ Some text
           expect(result).toContain(expectedContent);
           expect(result).toContain("iframe");
         });
+
         expect(result).toMatchSnapshot();
       });
     });
@@ -143,6 +145,7 @@ Some text
           expect(result).toContain(expectedContent);
           expect(inlineResult).toContain(expectedContent);
         });
+
         expect(inlineResult).not.toContain("<p>");
         expect(result).toContain("<p>");
         expect(result).toMatchSnapshot();

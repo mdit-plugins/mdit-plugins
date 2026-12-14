@@ -266,7 +266,7 @@ const hasLegacyImgSizeRule = (md: MarkdownIt): boolean => {
 
 /**
  * @deprecated Recommended to use `imgSize` instead.
- * @param md Markdown-it instance
+ * @param md - Markdown-it instance
  */
 export const legacyImgSize: PluginSimple = (md) => {
   // A second installation would add another `image` rule in front of the upstream one.

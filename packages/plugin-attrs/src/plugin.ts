@@ -17,7 +17,7 @@ import { createRules } from "./rules/index.js";
  * import from `markdown-it`: the dependency is only used as a type and everything runtime-related
  * comes from the `md` instance passed to the plugin.
  *
- * @param renderer Renderer instance of the current markdown-it instance
+ * @param renderer - Renderer instance of the current markdown-it instance
  * @returns Default fence render rule, or `undefined` when it cannot be resolved
  */
 const getDefaultFenceRule = (renderer: Renderer): RendererRule | undefined => {

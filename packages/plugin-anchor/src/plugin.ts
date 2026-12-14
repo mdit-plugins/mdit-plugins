@@ -3,7 +3,7 @@ import type { PluginWithOptions } from "@mdit/helper";
 import type { StateCore } from "markdown-it";
 
 import { defaultGetTokensText, defaultSlugify } from "./defaults.js";
-import type { AnchorEnv, AnchorOptions, ResolvedAnchorOptions } from "./options.js";
+import type { AnchorOptions, ResolvedAnchorOptions } from "./options.js";
 import { isLevelSelectedArray, isLevelSelectedNumber, uniqueSlug } from "./utils.js";
 
 const DEFAULT_PLACE_HOLDER = "heading";
@@ -37,7 +37,7 @@ export const anchor: PluginWithOptions<AnchorOptions> = (md, options = {}): void
   } = resolvedOptions;
 
   md.core.ruler.push("anchor", (state: StateCore): void => {
-    const env = (state.env.markdownItAnchor ??= { slugs: {} }) as AnchorEnv;
+    const env = (state.env.markdownItAnchor ??= { slugs: {} });
 
     const slugs = (env.slugs ??= {});
     const { tokens } = state;

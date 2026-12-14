@@ -37,7 +37,7 @@ const config: ViteUserConfigExport = defineConfig({
     {
       name: "compare-swap-reference-implementation",
       enforce: "pre",
-      resolveId(source: string, importer?: string) {
+      resolveId(source: string, importer?: string): string | null {
         if (!importer) return null;
 
         const importerPath = path.resolve(importer);

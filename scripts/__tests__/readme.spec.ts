@@ -20,7 +20,7 @@ const packages = discoverPackages(packagesDir);
 /**
  * Read the description line of a package README
  *
- * @param pkg Package metadata
+ * @param pkg - Package metadata
  * @returns Description line
  */
 const getReadmeDescription = (pkg: (typeof packages)[number]): string | undefined =>
@@ -41,7 +41,7 @@ const findDescriptionMismatches = (): string[] =>
 /**
  * Create a temporary packages directory with a single package fixture
  *
- * @param readme README content of the fixture
+ * @param readme - README content of the fixture
  * @returns Temporary packages directory
  */
 const createTempPackage = (readme: string): string => {
@@ -177,6 +177,7 @@ yarn add -D @mdit/plugin-attrs
     const tempDir = createTempPackage("# outdated\n");
 
     const written = syncAllReadmes({ directory: tempDir });
+
     expect(written.outdated).toHaveLength(1);
     expect(readFileSync(path.join(tempDir, "plugin-demo", "README.md"), "utf8")).toContain(
       "# @mdit/plugin-demo",
@@ -184,6 +185,7 @@ yarn add -D @mdit/plugin-attrs
     expect(syncAllReadmes({ check: true, directory: tempDir }).outdated).toStrictEqual([]);
 
     writeFileSync(path.join(tempDir, "plugin-demo", "README.md"), "# outdated\n");
+
     expect(syncAllReadmes({ check: true, directory: tempDir }).outdated).toHaveLength(1);
 
     rmSync(tempDir, { force: true, recursive: true });

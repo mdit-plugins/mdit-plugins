@@ -101,9 +101,11 @@ describe("synchronous mathjax plugin", () => {
 
   it("honors the a11y option", () => {
     const withA11y = setup({ output: "svg" });
+
     expect(withA11y.render(inline)).toContain("<mjx-assistive-mml");
 
     const withoutA11y = setup({ output: "svg", a11y: false });
+
     expect(withoutA11y.render(inline)).not.toContain("<mjx-assistive-mml");
 
     dispose(withA11y);

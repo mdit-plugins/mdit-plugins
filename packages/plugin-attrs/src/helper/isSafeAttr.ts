@@ -84,7 +84,7 @@ interface ParsedUrl {
  *
  * Applies the browser URL preprocessing described in the file header before reading the scheme.
  *
- * @param value Attribute value
+ * @param value - Attribute value
  * @returns The lower-cased scheme (empty for a relative URL) and the remaining value after `:`
  */
 const parseUrl = (value: string): ParsedUrl => {
@@ -123,7 +123,7 @@ const parseUrl = (value: string): ParsedUrl => {
  * The policy mirrors markdown-it's link validation: `javascript:`, `vbscript:` and `file:` are
  * rejected, and `data:` is only accepted for image data URLs.
  *
- * @param value Attribute value
+ * @param value - Attribute value
  * @returns Whether the value uses a dangerous URL scheme
  */
 const hasDangerousUrlScheme = (value: string): boolean => {
@@ -139,8 +139,8 @@ const hasDangerousUrlScheme = (value: string): boolean => {
  *
  * Event handler attributes and URL attributes with a dangerous URL scheme are considered unsafe.
  *
- * @param name Attribute name
- * @param value Attribute value
+ * @param name - Attribute name
+ * @param value - Attribute value
  * @returns Whether the attribute is safe
  */
 export const isSafeAttr = (name: string, value: string): boolean => {

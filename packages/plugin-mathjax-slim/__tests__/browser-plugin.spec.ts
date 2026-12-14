@@ -40,6 +40,7 @@ describe("browser font loading", () => {
     expect(warn).toHaveBeenCalledWith(expect.stringContaining("browser fonts use"));
 
     await mathjaxLib.asyncLoad("@mathjax/mathjax-newcm-font/js/svg/dynamic/latin.js");
+
     expect(importCdnModuleMock).toHaveBeenCalledWith(
       "https://unpkg.com/@mathjax/mathjax-newcm-font@4.1.3/mjs/svg/dynamic/latin.js?module",
     );

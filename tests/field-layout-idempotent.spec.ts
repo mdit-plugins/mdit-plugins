@@ -35,16 +35,19 @@ const expectBothPluginsWork = (markdownIt: MarkdownItType, name: string): void =
 describe("field and layout interop", () => {
   it("should keep both plugins working when field is installed first (name: layout)", () => {
     expect.hasAssertions();
+
     expectBothPluginsWork(new MarkdownIt().use(field, { name: "layout" }).use(layout), "layout");
   });
 
   it("should keep both plugins working when layout is installed first (name: layout)", () => {
     expect.hasAssertions();
+
     expectBothPluginsWork(new MarkdownIt().use(layout).use(field, { name: "layout" }), "layout");
   });
 
   it("should keep both plugins working when field is installed first (name: layout_container)", () => {
     expect.hasAssertions();
+
     expectBothPluginsWork(
       new MarkdownIt().use(field, { name: "layout_container" }).use(layout),
       "layout_container",
@@ -53,6 +56,7 @@ describe("field and layout interop", () => {
 
   it("should keep both plugins working when layout is installed first (name: layout_container)", () => {
     expect.hasAssertions();
+
     expectBothPluginsWork(
       new MarkdownIt().use(layout).use(field, { name: "layout_container" }),
       "layout_container",

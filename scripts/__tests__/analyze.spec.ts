@@ -19,9 +19,9 @@ const createTempPackagesDir = (): string => mkdtempSync(path.join(tmpdir(), "mdi
 /**
  * Create a package fixture with the given build output directories
  *
- * @param packagesDir Temporary packages directory
- * @param name Package directory name
- * @param outputDirs Build output directory names to create
+ * @param packagesDir - Temporary packages directory
+ * @param name - Package directory name
+ * @param outputDirs - Build output directory names to create
  */
 const createPackageFixture = (packagesDir: string, name: string, ...outputDirs: string[]): void => {
   mkdirSync(path.join(packagesDir, name), { recursive: true });
@@ -37,7 +37,7 @@ const createPackageFixture = (packagesDir: string, name: string, ...outputDirs: 
 /**
  * Run the analyze script
  *
- * @param dir Packages directory passed to the script
+ * @param dir - Packages directory passed to the script
  * @returns Spawn result
  */
 const runAnalyze = (dir: string): ReturnType<typeof spawnSync> =>

@@ -122,7 +122,7 @@ const URL_SCHEME_REGEXP = /^[\u0000-\u0020]*(?<scheme>[a-z][a-z0-9+.-]*):/i;
  * Browsers strip tab, line feed and carriage return characters before parsing the URL, so the
  * stripped value is only matched when the raw value has no scheme.
  *
- * @param value Attribute value / 属性值
+ * @param value - Attribute value / 属性值
  * @returns Lower-cased URL scheme, empty for relative URLs / 小写的 URL scheme，相对 URL 返回空字符串
  */
 const getUrlScheme = (value: string): string => {
@@ -137,7 +137,7 @@ const getUrlScheme = (value: string): string => {
 /**
  * Check whether an attribute value uses a dangerous URL scheme
  *
- * @param value Attribute value / 属性值
+ * @param value - Attribute value / 属性值
  * @returns Whether the value uses `javascript:` or `vbscript:` / 是否使用 `javascript:` 或 `vbscript:`
  */
 const hasDangerousUrlScheme = (value: string): boolean => {
@@ -161,8 +161,8 @@ const hasDangerousUrlScheme = (value: string): boolean => {
  * `style`）会被保留，其值会进行 HTML 转义。内联样式在现代浏览器中无法执行脚本，但不可信内容 仍可改变页面外观或触发外部 `url()` 请求；若需要严格隔离，请对渲染结果做 HTML
  * 清洗。
  *
- * @param name Attribute name / 属性名
- * @param value Attribute value / 属性值
+ * @param name - Attribute name / 属性名
+ * @param value - Attribute value / 属性值
  * @returns Whether the attribute is safe to render / 属性是否可安全输出
  */
 const isSafeAttr = (name: string, value: string): boolean => {
@@ -235,7 +235,7 @@ const ATTR_REGEXP = new RegExp(
  *
  * 可能执行脚本的属性（事件处理器，以及使用危险 URL scheme 的 URL 属性）会连同其值一起被丢弃，其余属性保留。 输出时属性值会进行 HTML 转义。
  *
- * @param data Input data with content string / 包含内容字符串的输入数据
+ * @param data - Input data with content string / 包含内容字符串的输入数据
  * @returns Data with attrs object and cleaned content string / 包含属性对象与清理后内容字符串的数据
  */
 export const extractAttrs = <Data extends { content: string }>(
@@ -334,7 +334,7 @@ export const appendStyle = (
  *
  * 作为第二道防线，可能执行脚本的属性（事件处理器，以及使用危险 URL scheme 的 URL 属性）会被丢弃；属性值会进行 HTML 转义。
  *
- * @param attrs Attrs object / 属性对象
+ * @param attrs - Attrs object / 属性对象
  * @returns Stringified attrs / 序列化后的属性字符串
  */
 export const stringifyAttrs = (attrs: Record<string, string>): string => {

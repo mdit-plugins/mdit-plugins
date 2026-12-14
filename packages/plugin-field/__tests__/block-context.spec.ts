@@ -24,6 +24,7 @@ describe("field items inside block contexts", () => {
 `);
 
     expectBalancedFields(result);
+
     expect(result).toContain(">prop</dt>");
     expect(result).toContain("Description");
     // No field close tag may be emitted before the matching open tags
@@ -39,6 +40,7 @@ describe("field items inside block contexts", () => {
 `);
 
     expectBalancedFields(result);
+
     expect(result).toContain(">prop</dt>");
     expect(result).toContain("Description");
     expect(result.indexOf("</dd>")).toBeGreaterThan(result.indexOf("<dt"));
@@ -56,6 +58,7 @@ describe("nested field items inside block contexts", () => {
 `);
 
     expectBalancedFields(result);
+
     expect(result).toContain(">root</dt>");
     expect(result).toContain(">quoted</dt>");
     expect(result).toContain("Quoted content.");
@@ -71,6 +74,7 @@ describe("nested field items inside block contexts", () => {
 `);
 
     expectBalancedFields(result);
+
     expect(result).toContain(">root</dt>");
     expect(result).toContain(">child</dt>");
     expect(result).toContain("Child content.");

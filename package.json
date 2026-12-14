@@ -27,8 +27,8 @@
   },
   "devDependencies": {
     "@codecov/bundle-analyzer": "2.0.1",
-    "@lerna-lite/cli": "5.9.1",
-    "@lerna-lite/publish": "5.9.1",
+    "@lerna-lite/cli": "5.9.2",
+    "@lerna-lite/publish": "5.9.2",
     "@mr-hope/tsconfig": "0.0.4",
     "@mr-hope/verify-commit-message": "0.1.1",
     "@types/node": "22.20.8",
@@ -44,12 +44,12 @@
     "npm-check-updates": "23.1.1",
     "oxc-config-hope": "0.3.15",
     "oxfmt": "0.82.0",
-    "oxlint": "1.94.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "picocolors": "1.1.1",
     "publint": "0.3.25",
-    "rimraf": "6.1.4",
-    "tsdown": "0.23.8",
+    "rimraf": "6.1.5",
+    "tsdown": "0.23.10",
     "typescript": "7.0.2",
     "unrun": "0.3.1",
     "vitest": "5.1.2"
@@ -67,7 +67,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.29.0",
       "onFail": "download"
     },
     "runtime": {

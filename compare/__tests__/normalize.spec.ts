@@ -79,6 +79,7 @@ describe("normalizer composition", () => {
 
 describe("token comparison", () => {
   const createToken = (overrides: Partial<Token>): Token =>
+    // oxlint-disable-next-line typescript/no-unsafe-class-instance-assignment -- plain object stands in for a token
     ({
       type: "paragraph_open",
       tag: "p",

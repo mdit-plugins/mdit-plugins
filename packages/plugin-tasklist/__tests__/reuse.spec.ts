@@ -81,7 +81,9 @@ describe("tasklist multiple renders", () => {
     expect(label.hasAttribute("for")).toBe(false);
     expect(input.hasAttribute("id")).toBe(false);
     expect(label.control).toBe(input);
+
     label.click();
+
     expect(input.checked).toBe(true);
   });
 });

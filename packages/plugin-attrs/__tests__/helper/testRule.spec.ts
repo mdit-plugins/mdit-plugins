@@ -6,6 +6,7 @@ import type { AttrRuleSet } from "../../src/rules/types.js";
 
 // Helper function to create a basic token
 const createToken = (overrides: Partial<Token> = {}): Token =>
+  // oxlint-disable-next-line typescript/no-unsafe-class-instance-assignment -- plain object stands in for a token
   ({
     type: "text",
     tag: "",

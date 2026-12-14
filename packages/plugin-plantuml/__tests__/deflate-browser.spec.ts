@@ -8,6 +8,7 @@ describe("deflate-browser", () => {
     const result = deflate(data);
 
     expect(result).toBeDefined();
+
     expectTypeOf(result).toBeString();
   });
 

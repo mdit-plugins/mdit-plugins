@@ -14,7 +14,7 @@ const sourceDirectories = readdirSync(packagesDir)
 /**
  * Recursively collect TypeScript source files under a directory
  *
- * @param dir Directory to scan
+ * @param dir - Directory to scan
  * @returns Absolute paths of TypeScript source files
  */
 const collectSourceFiles = (dir: string): string[] =>
@@ -29,7 +29,7 @@ const collectSourceFiles = (dir: string): string[] =>
 /**
  * Check whether an import/export clause only references types
  *
- * @param clause Clause between the keyword and `from`
+ * @param clause - Clause between the keyword and `from`
  * @returns Whether the clause is type-only
  */
 const isTypeOnlyClause = (clause: string): boolean => {
@@ -51,7 +51,7 @@ const isTypeOnlyClause = (clause: string): boolean => {
 /**
  * Find runtime imports of the peer package in a source file
  *
- * @param source Source file content
+ * @param source - Source file content
  * @returns Matched statements that import the peer package at runtime
  */
 const findRuntimeImports = (source: string): string[] => {

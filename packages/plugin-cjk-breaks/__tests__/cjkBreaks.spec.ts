@@ -10,8 +10,8 @@ const markdownIt = new MarkdownIt({ linkify: true }).use(cjkBreaks);
 /**
  * Create a token for token-level tests
  *
- * @param type Token type
- * @param content Token content
+ * @param type - Token type
+ * @param content - Token content
  * @returns Token
  */
 const createToken = (type: string, content: string): Token => {

@@ -1065,6 +1065,7 @@ describe("currentPath", () => {
     md.renderer.render(tokens, md.options, {});
 
     expect(consoleSpy).toHaveBeenCalledWith(expect.stringContaining("include_end failed"));
+
     consoleSpy.mockRestore();
   });
 

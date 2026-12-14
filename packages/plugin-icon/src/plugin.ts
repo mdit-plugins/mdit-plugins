@@ -20,7 +20,7 @@ const SPACE = 0x20;
  * autolinks and inline HTML, link labels, images, entities and escapes. Any other character is
  * scanned one by one, since no silent rule can hide a `::` or a line break behind it.
  *
- * @param charCode Character code / 字符编码
+ * @param charCode - Character code / 字符编码
  * @returns Whether the character can start a nested token / 该字符是否可以开始一个嵌套 token
  */
 const canStartToken = (charCode: number): boolean =>

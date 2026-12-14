@@ -89,7 +89,7 @@ const README_EXTRAS: Readonly<Record<string, ReadmeExtras>> = {
 /**
  * Read and validate a package manifest
  *
- * @param manifestPath Path to `package.json`
+ * @param manifestPath - Path to `package.json`
  * @returns Package metadata
  */
 const readManifest = (manifestPath: string): PackageManifest => {
@@ -117,7 +117,7 @@ const readManifest = (manifestPath: string): PackageManifest => {
  * whose homepage points elsewhere fall back to the directory name without the `plugin-` prefix.
  * `@mdit/helper` has no documentation page.
  *
- * @param pkg Package metadata
+ * @param pkg - Package metadata
  * @returns Documentation slug, or `null` when the package has no docs page
  */
 export const getDocsSlug = (pkg: Pick<PackageInfo, "dirName" | "homepage">): string | null => {
@@ -131,7 +131,7 @@ export const getDocsSlug = (pkg: Pick<PackageInfo, "dirName" | "homepage">): str
 /**
  * Remove trailing periods from a package description
  *
- * @param description Package description
+ * @param description - Package description
  * @returns Description without trailing periods
  */
 export const stripDescriptionPeriod = (description: string): string =>
@@ -140,7 +140,7 @@ export const stripDescriptionPeriod = (description: string): string =>
 /**
  * Render the description line of a README
  *
- * @param description Package description
+ * @param description - Package description
  * @returns Description ending with exactly one period
  */
 export const formatReadmeDescription = (description: string): string =>
@@ -152,8 +152,8 @@ export const formatReadmeDescription = (description: string): string =>
  * Packages that have comparison results also get a comparison section rendered from the committed
  * comparison data.
  *
- * @param pkg Package metadata
- * @param comparisonData Comparison data, defaults to the committed data
+ * @param pkg - Package metadata
+ * @param comparisonData - Comparison data, defaults to the committed data
  * @returns README content
  */
 export const renderReadme = (
@@ -216,7 +216,7 @@ export const renderReadme = (
 /**
  * Discover all packages under `packages/`
  *
- * @param directory Packages directory
+ * @param directory - Packages directory
  * @returns Package metadata sorted by directory name
  */
 export const discoverPackages = (directory: string = packagesDir): PackageInfo[] =>
@@ -246,9 +246,9 @@ export const discoverPackages = (directory: string = packagesDir): PackageInfo[]
 /**
  * Print a brief line diff between the actual and expected README
  *
- * @param readmePath README path
- * @param actual Current README content
- * @param expected Generated README content
+ * @param readmePath - README path
+ * @param actual - Current README content
+ * @param expected - Generated README content
  */
 const printDiff = (readmePath: string, actual: string, expected: string): void => {
   const actualLines = actual.split("\n");
@@ -291,7 +291,7 @@ export interface SyncReadmeOptions {
 /**
  * Generate the README of every package
  *
- * @param options Synchronization options
+ * @param options - Synchronization options
  * @returns Synchronization result
  */
 export const syncAllReadmes = ({

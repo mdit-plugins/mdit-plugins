@@ -37,7 +37,7 @@ const append3bytes = (b1: number, b2: number, b3: number): string => {
  *
  * Mapping: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_
  *
- * @param data The input string to encode
+ * @param data - The input string to encode
  * @returns The Base64 encoded string
  */
 export const customEncodeBase64 = (data: string): string => {
