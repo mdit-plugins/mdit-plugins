@@ -247,6 +247,10 @@ overrides:
   '@mdit/plugin-tex': workspace:*
   '@mdit/plugin-uml': workspace:*
   katex: ^0.19.0
+  '@types/fs-extra>@types/node': 22.20.8
+  '@types/jsonfile>@types/node': 22.20.8
+  '@types/sax>@types/node': 22.20.8
+  sitemap>@types/node: 22.20.8
 
 packageExtensionsChecksum: sha256-m9RGsJh+aAIIFl7FrZR/6ra0Bvv9yYlMdJVHsVmTnBk=
 
