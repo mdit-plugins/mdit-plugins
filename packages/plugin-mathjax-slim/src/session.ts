@@ -17,7 +17,9 @@
 import type { MathJaxNewcmFont as ChtmlFontType } from "@mathjax/mathjax-newcm-font/js/chtml.js";
 import type { MathJaxNewcmFont as SvgFontType } from "@mathjax/mathjax-newcm-font/js/svg.js";
 import type { AssistiveMmlHandler as AssistiveMmlHandlerType } from "@mathjax/src/js/a11y/assistive-mml.js";
-import type { LiteElement } from "@mathjax/src/js/adaptors/lite/Element.js";
+import type { LiteDocument } from "@mathjax/src/js/adaptors/lite/Document.js";
+import type { LiteElement, LiteNode } from "@mathjax/src/js/adaptors/lite/Element.js";
+import type { LiteText } from "@mathjax/src/js/adaptors/lite/Text.js";
 import type {
   LiteAdaptor,
   liteAdaptor as liteAdaptorType,
@@ -197,7 +199,7 @@ export const createSession = async (
   // per document (MathJax picks the first registered global handler, so making
   // it conditional per session would leak the first session's choice).
   // oxlint-disable-next-line new-cap
-  AssistiveMmlHandler(handler);
+  AssistiveMmlHandler<LiteNode, LiteText, LiteDocument>(handler);
 
   const documentOptions: DocumentOptions = {
     InputJax,

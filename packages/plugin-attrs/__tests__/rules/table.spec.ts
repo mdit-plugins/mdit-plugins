@@ -677,9 +677,12 @@ createDualRuleTests(
 describe("headerless tables", () => {
   it("should support tables without thead", () => {
     const markdownIt = new MarkdownIt();
-    // oxlint-disable-next-line no-warning-comments
-    // FIXME: `markdown-it-multimd-table` still relies on `md.utils.assign`, which was removed in markdown-it v15
-    Object.assign(markdownIt.utils, { assign: Object.assign });
+    // `markdown-it-multimd-table` still relies on `md.utils.assign`, which was removed in markdown-it v15
+    Object.defineProperty(markdownIt, "utils", {
+      configurable: true,
+      value: { ...markdownIt.utils, assign: Object.assign },
+      writable: true,
+    });
     markdownIt.use(multimdTable, { headerless: true }).use(attrs);
 
     const src = `\

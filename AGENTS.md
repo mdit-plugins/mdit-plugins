@@ -10,7 +10,7 @@
 - **Project type**: TypeScript monorepo using pnpm workspaces.
 - **Packages**: 41 plugin packages (`@mdit/plugin-*`) plus the shared `@mdit/helper`.
 - **Node.js**: `>= 22` (`engines.node`). `devEngines.runtime` pins the tested floors
-  (`^22.23.4 || ^24.22.1 || ^26.13.0`); CI runs all three majors.
+  (`^22.24.0 || ^24.24.0 || ^26.15.1`); CI runs all three majors.
 - **Package manager**: pnpm 12, with the exact version pinned in `devEngines.packageManager`.
   `pnpm-lock.yaml` must stay committed.
 - **Targets**: browser and Node.js. `@mdit/plugin-include`, `@mdit/plugin-snippet`, and the
