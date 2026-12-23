@@ -65,11 +65,6 @@ overrides:
   "@mdit/plugin-uml": workspace:*
   # The plugins support katex 0.19; force it for the docs toolchain as well
   katex: ^0.19.0
-  # Keep transitive type definitions on the project's pinned @types/node major
-  "@types/fs-extra>@types/node": 22.20.8
-  "@types/jsonfile>@types/node": 22.20.8
-  "@types/sax>@types/node": 22.20.8
-  "sitemap>@types/node": 22.20.8
 
 packageExtensions:
   # FIXME: This is a bug in mathjax
