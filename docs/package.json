@@ -24,7 +24,7 @@
     "@vuepress/plugin-docsearch": "2.0.0-rc.144",
     "@vuepress/plugin-markdown-field": "2.0.0-rc.144",
     "markdown-it": "catalog:",
-    "sass-embedded": "1.109.0",
+    "sass-embedded": "2.3.0",
     "vue": "3.5.48",
     "vuepress": "2.0.0-rc.33",
     "vuepress-shared": "2.0.0-rc.112",
