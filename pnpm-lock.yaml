@@ -833,7 +833,7 @@ importers:
         version: 15.2.2
       synckit:
         specifier: ^0.12.5
-        version: 0.12.5
+        version: 0.12.6
     devDependencies:
       '@mathjax/mathjax-tex-font':
         specifier: 'catalog:'
@@ -852,7 +852,7 @@ importers:
         version: 15.2.2
       synckit:
         specifier: ^0.12.5
-        version: 0.12.5
+        version: 0.12.6
     devDependencies:
       '@mathjax/mathjax-tex-font':
         specifier: 'catalog:'
@@ -4535,8 +4535,8 @@ packages:
     resolution: {integrity: sha512-gAQ9qrUN/UCypHtGFbbe7Rc/f9bzO88IwrG8TDo/aMKAApKyD6E3W4Cm0EfhfBb6Z6SKt59tTCTfD+n1xmAvMg==}
     engines: {node: '>=16.0.0'}
 
-  synckit@0.12.5:
-    resolution: {integrity: sha512-2OzFh+skG6WSFgMyTZQJk0POi7SBzsf4mCj3zPzxNrpMg/bDVg3d0bnq6w4P+UNg7WKbGufevjg9eqwcpRQphA==}
+  synckit@0.12.6:
+    resolution: {integrity: sha512-Z1YecCftKMEqT0teqsrVHY7NmPbpzf9kS5Jtxg+iVsCvf7QEXAZV26kEeiH5XWx4bmUwnHyN3mBEy8IDTq7h8g==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
   tar@7.5.24:
@@ -6958,7 +6958,7 @@ snapshots:
       '@vuepress/highlighter-helper': 2.0.0-rc.144(cd6f8a267ccaf95f8b2c7bb6c7709487)
       nanoid: 6.0.2
       shiki: 4.8.2
-      synckit: 0.12.5
+      synckit: 0.12.6
       vuepress: 2.0.0-rc.33(@vue/compiler-sfc@3.5.48)(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@22.20.8)(@vue/compiler-sfc@3.5.48)(sass-embedded@1.109.0)(sass@1.109.0)(supports-color@8.1.1)(typescript@7.1.2)(yaml@2.9.1))(rolldown@1.6.0)(supports-color@8.1.1)(typescript@7.1.2)(vite@8.4.6(@types/node@22.20.8)(sass-embedded@1.109.0)(sass@1.109.0)(yaml@2.9.1))(vue@3.5.48(typescript@7.1.2))
     transitivePeerDependencies:
       - '@vuepress/bundler-rspack'
@@ -8966,7 +8966,7 @@ snapshots:
 
   sync-message-port@1.2.0: {}
 
-  synckit@0.12.5:
+  synckit@0.12.6:
     dependencies:
       '@pkgr/core': 0.3.6
 
