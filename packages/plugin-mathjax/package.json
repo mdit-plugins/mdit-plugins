@@ -49,7 +49,7 @@
     "@mathjax/mathjax-newcm-font": "catalog:",
     "@mathjax/src": "catalog:",
     "@mdit/plugin-tex": "workspace:*",
-    "synckit": "^0.12.3"
+    "synckit": "^0.12.5"
   },
   "devDependencies": {
     "@mathjax/mathjax-tex-font": "catalog:"
