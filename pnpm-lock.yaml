@@ -349,8 +349,8 @@ importers:
         specifier: 'catalog:'
         version: 15.2.2
       markdown-it-abbr:
-        specifier: 2.0.0
-        version: 2.0.0
+        specifier: 2.0.2
+        version: 2.0.2
       markdown-it-anchor:
         specifier: 10.1.1
         version: 10.1.1(markdown-it@15.2.2)
@@ -3578,8 +3578,8 @@ packages:
   markdown-exit@2.1.3:
     resolution: {integrity: sha512-kHd0ffgNzRsjyd8ovxZX1iQsv1tkpRU9F7EGDcrMDxB6IwF5w0IMphqhIfDCSlgTh+NYSFyANaGQHsgHZU7mDw==}
 
-  markdown-it-abbr@2.0.0:
-    resolution: {integrity: sha512-of7C8pXSjXjDojW4neNP+jD7inUYH/DO0Ca+K/4FUEccg0oHAEX/nfscw0jfz66PJbYWOAT9U8mjO21X5p6aAw==}
+  markdown-it-abbr@2.0.2:
+    resolution: {integrity: sha512-Bc3bzS6oUNJdA6fiNyX4m5hZFUOaC50UWZSbNbsbUJFu6Re56WLjgWm9JmskfGqMVb8IOLKihN5psAQfY/7gNA==}
 
   markdown-it-anchor@10.1.1:
     resolution: {integrity: sha512-fMikfNCUaSAOJgW+ohMyaNTXjDBW8CUYf8M0eQDxN8WT8xZDjxLfBCvJdwuOwn8Q590TkTsM/dZ+NMwwhLYE5w==}
@@ -7912,7 +7912,7 @@ snapshots:
       punycode.js: 2.3.1
       uc.micro: 3.0.0
 
-  markdown-it-abbr@2.0.0: {}
+  markdown-it-abbr@2.0.2: {}
 
   markdown-it-anchor@10.1.1(markdown-it@15.2.2):
     dependencies:
