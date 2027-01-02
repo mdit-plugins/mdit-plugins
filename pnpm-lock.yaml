@@ -370,8 +370,8 @@ importers:
         specifier: 4.0.1
         version: 4.0.1
       markdown-it-emoji:
-        specifier: 3.1.0
-        version: 3.1.0
+        specifier: 3.1.1
+        version: 3.1.1
       markdown-it-footnote:
         specifier: 4.1.0
         version: 4.1.0
@@ -3615,8 +3615,8 @@ packages:
   markdown-it-deflist@4.0.1:
     resolution: {integrity: sha512-Dn+ckqPdv8lIw54pBJwQ2HS2SlSTzBfVEc3mFXwwvfS+zpO0Arz7sqjNefQFWNfD+QHtKNmxVNgGtgew75excg==}
 
-  markdown-it-emoji@3.1.0:
-    resolution: {integrity: sha512-NhmMEH2ywduD4Nty1E8uB5NqfLhAT1VR0dyvoJyStKOqCzbZmVdn/+8wj7zpDsb/fLBikpCPsWwxqKlvMmbz4g==}
+  markdown-it-emoji@3.1.1:
+    resolution: {integrity: sha512-fPg588JGBFSjpJ/Zxj3byswYymUkV/HiSei/p7jK0z1aVVz4tSEjAo3FV3XtGAHEb7v10cQr4drOjp0by8mzzQ==}
 
   markdown-it-footnote@4.1.0:
     resolution: {integrity: sha512-k8Te+gc5NZgjTJvJQ9P26gGNaGD3YBmFdfJPdvvgLW5S4yoBAOH2FkLUzXkZQRLYi+5A+NnR2fCrv0w4Ozl4kQ==}
@@ -7935,7 +7935,7 @@ snapshots:
 
   markdown-it-deflist@4.0.1: {}
 
-  markdown-it-emoji@3.1.0: {}
+  markdown-it-emoji@3.1.1: {}
 
   markdown-it-footnote@4.1.0: {}
 
