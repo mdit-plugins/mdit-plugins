@@ -48,7 +48,7 @@
     "oxlint-tsgolint": "7.1.2000",
     "picocolors": "1.1.1",
     "publint": "0.3.25",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "tsdown": "0.23.13",
     "typescript": "7.1.2",
     "unrun": "0.3.1",
