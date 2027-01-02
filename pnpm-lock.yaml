@@ -373,8 +373,8 @@ importers:
         specifier: 3.1.1
         version: 3.1.1
       markdown-it-footnote:
-        specifier: 4.1.0
-        version: 4.1.0
+        specifier: 4.2.0
+        version: 4.2.0
       markdown-it-github-alerts:
         specifier: 1.0.1
         version: 1.0.1(markdown-it@15.2.2)
@@ -3618,8 +3618,8 @@ packages:
   markdown-it-emoji@3.1.1:
     resolution: {integrity: sha512-fPg588JGBFSjpJ/Zxj3byswYymUkV/HiSei/p7jK0z1aVVz4tSEjAo3FV3XtGAHEb7v10cQr4drOjp0by8mzzQ==}
 
-  markdown-it-footnote@4.1.0:
-    resolution: {integrity: sha512-k8Te+gc5NZgjTJvJQ9P26gGNaGD3YBmFdfJPdvvgLW5S4yoBAOH2FkLUzXkZQRLYi+5A+NnR2fCrv0w4Ozl4kQ==}
+  markdown-it-footnote@4.2.0:
+    resolution: {integrity: sha512-2Tc0V5GZH8zee/jbSBDYVhGpaLzpU2YEjA6+FnRRV4uSmTphiJxRB7WyTPPqIpSqCVVA52/3XsBx2S7ZdPfEqQ==}
 
   markdown-it-github-alerts@1.0.1:
     resolution: {integrity: sha512-NNATF4QdoGI07hyCitoB2YqJ1YcNVCKT89ut2VtfFY9rkeFCXe/V2lOonKQLpJiq5DjiZZepf97BJx5xOjFIAw==}
@@ -7937,7 +7937,7 @@ snapshots:
 
   markdown-it-emoji@3.1.1: {}
 
-  markdown-it-footnote@4.1.0: {}
+  markdown-it-footnote@4.2.0: {}
 
   markdown-it-github-alerts@1.0.1(markdown-it@15.2.2):
     dependencies:
